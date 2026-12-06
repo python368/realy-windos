@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+reference/
+shots/
+.qpa-fonts/
+.DS_Store
+dist/
+build/
